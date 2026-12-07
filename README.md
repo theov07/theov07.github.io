@@ -26,7 +26,6 @@ Then open `http://localhost:4000`.
 - `_pages/education.html`: academic background
 - `_pages/research*.html`: public research hub and detailed case studies
 - `_pages/projects.html`: selected projects and competitions
-- `files/Resume_Theo_Verdelhan.pdf`: downloadable one-page resume
 - `assets/css/orderbook-preview.css`: homepage visual system
 - `assets/js/orderbook-preview.js`: live order book and paper-execution dashboard
 - `assets/css/quant-site.css`: interior-page visual system
